@@ -72,7 +72,23 @@ python main.py
 * /model <model_name>: Switch the active Ollama model directly from the chat interface (e.g., /model llama3).
 
 ---
+---
 
+### SYDRA on Agensi
+
+<a href="https://www.agensi.io/skills/sydra-linux-hardware-rgb-fan-controller">
+  <img src="https://www.agensi.io/favicon.ico" width="42" align="left" alt="Agensi" />
+</a>
+
+**SYDRA: Linux Hardware, RGB & Fan Controller** is now officially published on [Agensi Marketplace](https://www.agensi.io/skills/sydra-linux-hardware-rgb-fan-controller).
+
+A Linux hardware control skill that enables AI agents to monitor system thermals, manage fan profiles, and control RGB lighting.
+
+**[View on Agensi →](https://www.agensi.io/skills/sydra-linux-hardware-rgb-fan-controller)**
+
+<br clear="left"/>
+
+---
 ## Repository Setup & Security
 
 Ensure sensitive files are ignored before pushing to GitHub:
